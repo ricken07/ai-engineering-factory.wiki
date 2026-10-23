@@ -1,0 +1,17 @@
+# Organization Catalog Template
+
+Copy and adapt this template for your organization.
+
+```yaml
+# Copy this file to organization/catalogs/<organization-id>.yaml and adapt it.
+# This template is intentionally provider-, stack- and organization-neutral.
+apiVersion: aief.dev/v1alpha1
+kind: OrganizationCatalog
+metadata:
+  id: example-organization
+  name: Example Organization Engineering Catalog
+  version: 1.0.0
+extends: [factory-default@1.0.0]
+practiceRefs: []
+profileBindings: {}
+```
