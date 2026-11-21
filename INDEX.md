@@ -104,7 +104,7 @@ This is the authoritative documentation structure for AIEF. Use this index to na
 | [09 — Governance & Versioning](https://github.com/ricken07/ai-engineering-factory/wiki/09-governance) | Semantic versioning, the published Git tag as the organization's single reference, release process, review requirements for schema/policy/workflow changes, compatibility checks, ownership model | Governance, release managers |
 | [10 — Security Baseline](https://github.com/ricken07/ai-engineering-factory/wiki/10-security) | Security principles, least privilege, no secrets in prompts, destructive operations, critical changes, permission templates | Security, operators |
 | [20 — Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation) | Policies re-evaluated after impact analysis and planning. Monotonic risk/scope. Escalation audit trail. | Governance, operators |
-| [34 — Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval) | Approving gates with `/approve` in the agent session (harness hook) or in a terminal; recorded approver assurance; `OBSERVED` required at critical risk. | Developers, governance, operators |
+| [34 — Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval) | Approving gates with `/approve` in the agent session (harness hook) or in a terminal; decisions on review findings (`/waive`); every approval must be `OBSERVED`; coding agent harness permission rules. | Developers, governance, operators |
 
 **What you'll learn:**
 - How to declare policies at Factory, project, repository or task level
@@ -160,7 +160,7 @@ This is the authoritative documentation structure for AIEF. Use this index to na
 
 | Document | Purpose | Audience |
 |----------|---------|----------|
-| [18 — Workspace & Git Safety](https://github.com/ricken07/ai-engineering-factory/wiki/18-workspace-git-safety) | Safety boundary, canonical Project State Store, WorkspaceBinding, worktree/check-out strategies and drift handling. | Operators, developers |
+| [18 — Workspace & Git Safety](https://github.com/ricken07/ai-engineering-factory/wiki/18-workspace-git-safety) | Safety boundary, canonical Project State Store, WorkspaceBinding, worktree/check-out strategies, drift handling and governed integration (before-merge). | Operators, developers |
 | [19 — Idempotence & Execution Leases](https://github.com/ricken07/ai-engineering-factory/wiki/19-idempotence-execution-leases) | Execution-scoped ownership across worktrees/agents, replay-safe operation IDs and handoff. | Operators, adapter developers |
 
 **What you'll learn:**
@@ -177,7 +177,7 @@ This is the authoritative documentation structure for AIEF. Use this index to na
 | Document | Purpose | Audience |
 |----------|---------|----------|
 | [26 — Task Execution Log](https://github.com/ricken07/ai-engineering-factory/wiki/26-task-execution-log) | Query and inspect the local task journal (events.jsonl) | Operators, debuggers |
-| [29 — Evidence Chain & Validation Replay](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay) | Acceptance criteria, revision-bound validation, trusted review identity and fingerprinted EvidenceBundle. | Developers, reviewers |
+| [29 — Evidence Chain & Validation Replay](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay) | Acceptance criteria, revision-bound validation, trusted review identity, bounded rework, human decisions on review findings and fingerprinted EvidenceBundle. | Developers, reviewers |
 | [32 — Runtime Observability](https://github.com/ricken07/ai-engineering-factory/wiki/32-runtime-observability) | Structured events and monotonic timing with explicit availability and redaction. | Operators, debuggers |
 | [33 — Evaluation Harness](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) | Conformance levels plus explicit experimental conditions L0–L3 and reproducibility metadata. | Developers, QA |
 
