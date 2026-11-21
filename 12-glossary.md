@@ -24,6 +24,9 @@
   `interactive-terminal` are `OBSERVED` and let a gate pass; `agent-relay` and
   `non-interactive` approvals are refused and recorded as evidence. See
   [34](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval).
+- **Bound plan**: plan and verification specification fixed before an
+  execution starts (`--bound-plan`, `--bound-verification`); the Runtime
+  records the planning phase from them, unchanged and verified by hash.
 - **Rework**: return to implementation after a review that did not approve
   the change; bounded, recorded in `reworks`. See [29](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay).
 - **Finding decision**: the human's explicit, justified decision that a
