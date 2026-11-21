@@ -179,7 +179,7 @@ This is the authoritative documentation structure for AIEF. Use this index to na
 | [26 — Task Execution Log](https://github.com/ricken07/ai-engineering-factory/wiki/26-task-execution-log) | Query and inspect the local task journal (events.jsonl) | Operators, debuggers |
 | [29 — Evidence Chain & Validation Replay](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay) | Acceptance criteria, revision-bound validation, trusted review identity, bounded rework, human decisions on review findings and fingerprinted EvidenceBundle. | Developers, reviewers |
 | [32 — Runtime Observability](https://github.com/ricken07/ai-engineering-factory/wiki/32-runtime-observability) | Structured events and monotonic timing with explicit availability and redaction. | Operators, debuggers |
-| [33 — Evaluation Harness](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) | Conformance levels plus explicit experimental conditions L0–L3 and reproducibility metadata. | Developers, QA |
+| [33 — Evaluation Harness](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) | Conformance levels, experimental conditions L0–L3, the launcher of experimental units and reproducibility metadata. | Developers, QA |
 
 **What you'll learn:**
 - How to debug a failed task
