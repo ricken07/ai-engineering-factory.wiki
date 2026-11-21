@@ -24,6 +24,8 @@
   `interactive-terminal` are `OBSERVED` and let a gate pass; `agent-relay` and
   `non-interactive` approvals are refused and recorded as evidence. See
   [34](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval).
+- **Rework**: return to implementation after a review that did not approve
+  the change; bounded, recorded in `reworks`. See [29](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay).
 - **Review independence**: `INDEPENDENT`, `NOT_INDEPENDENT`, `UNVERIFIED` or
   `NOT_REQUIRED`, derived from Runtime-held identities rather than review text.
 - **EvidenceBundle**: fingerprinted index of evidence references, governance,
