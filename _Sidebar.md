@@ -36,6 +36,7 @@
 - [09 — Governance & Versioning](https://github.com/ricken07/ai-engineering-factory/wiki/09-governance)
 - [10 — Security Baseline](https://github.com/ricken07/ai-engineering-factory/wiki/10-security)
 - [20 — Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation)
+- [34 — Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval)
 
 **Context & Knowledge**
 

@@ -104,6 +104,7 @@ This is the authoritative documentation structure for AIEF. Use this index to na
 | [09 — Governance & Versioning](https://github.com/ricken07/ai-engineering-factory/wiki/09-governance) | Semantic versioning, the published Git tag as the organization's single reference, release process, review requirements for schema/policy/workflow changes, compatibility checks, ownership model | Governance, release managers |
 | [10 — Security Baseline](https://github.com/ricken07/ai-engineering-factory/wiki/10-security) | Security principles, least privilege, no secrets in prompts, destructive operations, critical changes, permission templates | Security, operators |
 | [20 — Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation) | Policies re-evaluated after impact analysis and planning. Monotonic risk/scope. Escalation audit trail. | Governance, operators |
+| [34 — Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval) | Approving gates with `/approve` in the agent session (harness hook) or in a terminal; recorded approver assurance; `OBSERVED` required at critical risk. | Developers, governance, operators |
 
 **What you'll learn:**
 - How to declare policies at Factory, project, repository or task level
@@ -218,7 +219,7 @@ This is the authoritative documentation structure for AIEF. Use this index to na
 | Topic | Primary | Secondary |
 |-------|---------|-----------|
 | **Permissions** | [25 — Agent Permissions](https://github.com/ricken07/ai-engineering-factory/wiki/25-agent-permissions) | [10 — Security Baseline](https://github.com/ricken07/ai-engineering-factory/wiki/10-security), [04 — Runtime Model](https://github.com/ricken07/ai-engineering-factory/wiki/04-runtime-model) |
-| **Policy and Risk** | [05 — Policy Resolution](https://github.com/ricken07/ai-engineering-factory/wiki/05-policy-resolution) | [20 — Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation), [09 — Governance](https://github.com/ricken07/ai-engineering-factory/wiki/09-governance) |
+| **Policy and Risk** | [05 — Policy Resolution](https://github.com/ricken07/ai-engineering-factory/wiki/05-policy-resolution) | [20 — Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation), [34 — Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval), [09 — Governance](https://github.com/ricken07/ai-engineering-factory/wiki/09-governance) |
 | **Organization Practices** | [16 — Org Engineering Context](https://github.com/ricken07/ai-engineering-factory/wiki/16-organization-engineering-context) | [24 — Organization Knowledge Catalog](https://github.com/ricken07/ai-engineering-factory/wiki/24-organization-knowledge-catalog), [21 — Effective Context](https://github.com/ricken07/ai-engineering-factory/wiki/21-effective-engineering-context) |
 | **Context Loading** | [06 — Context & Knowledge Lifecycle](https://github.com/ricken07/ai-engineering-factory/wiki/06-context-and-memory) | [21 — Effective Context](https://github.com/ricken07/ai-engineering-factory/wiki/21-effective-engineering-context) |
 | **Task Execution** | [11 — Task Lifecycle](https://github.com/ricken07/ai-engineering-factory/wiki/11-lifecycle) | [04 — Runtime Model](https://github.com/ricken07/ai-engineering-factory/wiki/04-runtime-model), [26 — Execution Log](https://github.com/ricken07/ai-engineering-factory/wiki/26-task-execution-log) |
@@ -252,7 +253,7 @@ The **README** provides:
 
 This **INDEX** provides:
 - Organized navigation by task and use case
-- All 35 reference documents
+- All 36 reference documents
 - Cross-references between related docs
 - Where to start based on your role
 

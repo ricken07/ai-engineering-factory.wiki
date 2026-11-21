@@ -69,6 +69,7 @@ AIEF's documentation is organized by **task and audience**, not by file number. 
 | Import a documentation backlog | [Backlog Import Runtime](https://github.com/ricken07/ai-engineering-factory/wiki/30-backlog-import-runtime) | [Task Tracking & Provider](https://github.com/ricken07/ai-engineering-factory/wiki/17-task-tracking-provider-runtime) |
 | Test AIEF or an adapter | [Evaluation Harness](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) | [Runtime Conformance](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) |
 | Understand task dependencies | [Task Ordering & Readiness](https://github.com/ricken07/ai-engineering-factory/wiki/31-task-ordering-and-readiness) | [Task Lifecycle](https://github.com/ricken07/ai-engineering-factory/wiki/11-lifecycle) |
+| Approve a gate | [Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval) | [Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation) |
 | Look up a term | [Glossary](https://github.com/ricken07/ai-engineering-factory/wiki/12-glossary) | (Usually enough) |
 
 ### 3. By Category (Browse the organized topics)
