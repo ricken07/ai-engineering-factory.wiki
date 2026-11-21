@@ -114,6 +114,10 @@ Runtime then records the planning phase from these files, unchanged and
 verified by hash, instead of letting the agent write a plan
 ([Bound plan](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay#bound-plan)).
 
+What each run actually delivered to the agent is in its
+[payload ledger](https://github.com/ricken07/ai-engineering-factory/wiki/29-evidence-chain-and-replay#payload-ledger): snapshots,
+hashes and the classification of every item and phase-brief section.
+
 Example descriptor-producing Runtime invocation:
 
 ```bash
