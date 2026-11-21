@@ -27,7 +27,7 @@ The executable boundary is exposed by `aief` and `aief.service.RuntimeService`:
 - normalize an external or local Task;
 - compile workflow phases and Core Skill contracts;
 - create and resume schema-conformant Execution state;
-- validate every submitted phase result against the Skill output schema;
+- validate every submitted phase result against the Skill output schema, then every applicable output contract;
 - persist an artifact before entering a post-phase approval gate;
 - create an agent-neutral Handoff.
 
@@ -74,6 +74,20 @@ An adapter must not implement intent rules or workflow logic. It must:
 5. submit structured output with `aief execution complete-phase`;
 6. stop when the state is `waiting-approval`, `blocked` or `failed`;
 7. resume only through the same persisted Execution.
+
+`execution next` starts the phase: it delivers the Skill contract and the
+engineering context and records `preparedAt` on the phase. `complete-phase`
+refuses a phase the Runtime did not start, so an output cannot skip that
+context.
+
+The engineering context reaches the agent through a phase brief,
+`phase-brief-<phase>.md` in the execution directory. It holds each applicable
+practice and project context document once, with the repositories it applies
+to, and the Skill and output contracts. The command output only returns
+`phaseBrief` (path, SHA-256, size) and the context identifiers, so agent tools
+that truncate large outputs cannot hide a practice. Adapters read the brief
+completely before working on the phase. The full contexts remain persisted as
+`engineering-context-<repository>-<skill>.yaml`.
 
 Claude `/implement` and Codex `$implement` are therefore different native entry points to the same Runtime.
 
@@ -124,6 +138,13 @@ Create only the normalized task:
 ```bash
 aief intake "Corrige le bug EGW-327" --project . --factory /opt/factory/1.7.0 --json
 ```
+
+A tracker reference becomes the task identifier when the request names it as
+such. An issue URL or a qualified `group/project#42` reference counts wherever
+it appears. A bare key such as `EGW-327` counts only as the first or last word
+of the request: in the middle of a sentence ("la migration ARCH-01 de api")
+it usually names a decision or a document, and the task gets a local
+identifier instead.
 
 List the registered tasks in dependency order, or only the ones nothing prevents starting:
 

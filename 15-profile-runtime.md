@@ -40,6 +40,30 @@ The Runtime obtains impacted repository IDs in this order:
 
 It fails closed when impact is unknown, a repository ID is absent from `project.yaml`, a path escapes the workspace, the directory is missing, a profile is unknown, or no applicable command can be resolved.
 
+Commands run where the execution changed the code: in `worktree` mode, the
+execution worktree recorded by workspace preparation. A worktree-mode
+validation without a prepared worktree fails closed instead of testing the main
+checkout.
+
+## Modules of one build
+
+When impacted repositories are modules of one Git root (for example the `api`
+and `app` Maven modules of one reactor), building a module alone would resolve
+its sibling modules from stale local artifacts. A profile can declare an
+`aggregate` block; when the root holds its discovery files, the Runtime runs
+those commands once from the root, with `{modules}` replaced by the impacted
+module paths:
+
+```yaml
+aggregate:
+  discovery: {files: [pom.xml, mvnw]}
+  commands:
+    build: [./mvnw, verify, -pl, '{modules}', -am]
+    test: [./mvnw, test, -pl, '{modules}', -am]
+```
+
+Without an aggregating profile, each module keeps its own commands.
+
 ## Governance
 
 Planning is side-effect free:
@@ -51,15 +75,22 @@ aief execution profile-validation <execution-id> --project . --factory /factory/
 Execution is explicit:
 
 ```bash
-aief execution profile-validation <execution-id> --execute --project . --factory /factory/1.7.0
+aief execution profile-validation <execution-id> --execute --owner <lease-owner> --project . --factory /factory/1.7.0
 ```
+
+The Runtime alone completes the validation phase: `complete-phase` refuses a
+`validate-change` output submitted by an agent, so the persisted report is
+always observed evidence, never a declared claim. When an agent holds the
+Execution lease, `--owner` names it.
 
 The Runtime executes commands only when:
 
 - the current phase uses `validate-change`;
 - the Execution is not waiting, blocked, failed or cancelled;
 - preceding workflow gates have been satisfied;
-- effective task/project autonomy is at least `L2`.
+- effective task/project autonomy is at least `L2`, or the change is a proposal
+  the Runtime applied through the human `apply-proposal` gate (see
+  [05](https://github.com/ricken07/ai-engineering-factory/wiki/05-policy-resolution#proposed-changes)).
 
 ## Poly-repository example
 

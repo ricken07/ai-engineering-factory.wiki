@@ -16,7 +16,24 @@ Organization mandatory/default practices
   -> EffectiveEngineeringContext
 ```
 
+`analyze-impact` is the phase that decides which repositories are impacted.
+When it starts before any repository is known, every repository declared by the
+project is a candidate and receives its context, so the analysis applies the
+same practices and domain catalog as the later phases.
+
 The most local layer wins only when the referenced practice allows it. A mandatory practice cannot be disabled or overridden by Project, Repository or Task.
+
+## Project context documents
+
+The project context documents declared in `.ai/project.yaml` complement the selected practices with `source: project`:
+
+| Context key | Practice id | Category |
+|---|---|---|
+| `conventions` | `project-convention` | `convention` |
+| `architecture` | `project-architecture` | `architecture` |
+| `domain` | `project-domain` | `architecture` |
+
+A document is included only when the Skill requires its category. The domain context travels with architecture because `context-policy` already requires it once domains are identified, and `analyze-impact` needs the domain vocabulary to classify impact in the first place.
 
 ## Isolation from unreferenced organization catalogs
 
