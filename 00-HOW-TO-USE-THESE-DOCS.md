@@ -1,10 +1,10 @@
 # How to Use AIEF Documentation
 
-This guide helps you navigate the 34 reference documents efficiently based on your role and current task.
+This guide helps you navigate the 35 reference documents efficiently based on your role and current task.
 
 ## The Documentation Philosophy
 
-AIEF's documentation is organized by **task and audience**, not by file number. The file numbers (00–33) reflect historical development order and are kept for stable references. Use them only if directly linked or cited.
+AIEF's documentation is organized by **task and audience**, not by file number. The file numbers (00–35) reflect historical development order and are kept for stable references. Use them only if directly linked or cited.
 
 **Your entry point is always one of these:**
 1. The **README** for the 30-second pitch and quick start
@@ -70,6 +70,7 @@ AIEF's documentation is organized by **task and audience**, not by file number. 
 | Test AIEF or an adapter | [Evaluation Harness](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) | [Runtime Conformance](https://github.com/ricken07/ai-engineering-factory/wiki/33-evaluation-harness) |
 | Understand task dependencies | [Task Ordering & Readiness](https://github.com/ricken07/ai-engineering-factory/wiki/31-task-ordering-and-readiness) | [Task Lifecycle](https://github.com/ricken07/ai-engineering-factory/wiki/11-lifecycle) |
 | Approve a gate | [Human Approval](https://github.com/ricken07/ai-engineering-factory/wiki/34-human-approval) | [Dynamic Policy Re-evaluation](https://github.com/ricken07/ai-engineering-factory/wiki/20-dynamic-policy-reevaluation) |
+| Know what an action runs and where a human decides | [Workflow Execution Processes](https://github.com/ricken07/ai-engineering-factory/wiki/35-workflow-execution-processes) | [Task Lifecycle](https://github.com/ricken07/ai-engineering-factory/wiki/11-lifecycle) |
 | Look up a term | [Glossary](https://github.com/ricken07/ai-engineering-factory/wiki/12-glossary) | (Usually enough) |
 
 ### 3. By Category (Browse the organized topics)
